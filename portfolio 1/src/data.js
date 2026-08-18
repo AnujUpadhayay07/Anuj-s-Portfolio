@@ -34,7 +34,7 @@ export const theme = {
     label: "SDE",
     tagline: "I build systems that don't break at 3 AM.",
     about:
-      "Second-year BCA student at BIT Mesra, Ranchi, focused on backend systems and shipping full-stack products end to end — REST APIs, auth, RBAC, and cloud deployment. I've built and deployed three production apps (ResumeIQ, MediBook, CampusCare+) solo, debugging everything from race conditions in live interview rooms to double-booking bugs in appointment systems. Currently deep in DSA and system design prep for placements, with a 160-day GFG streak and a 1st-place hackathon win under my belt.",
+      "Third-year BCA student at BIT Mesra, Ranchi, focused on backend systems and shipping full-stack products end to end — REST APIs, auth, RBAC, and cloud deployment. I've built and deployed three production apps (ResumeIQ, MediBook, CampusCare+) solo, debugging everything from race conditions in live interview rooms to double-booking bugs in appointment systems. Currently deep in DSA and system design prep for placements, with a 160-day GFG streak and a 1st-place hackathon win under my belt.",
   },
   ml: {
     label: "AI/ML",
