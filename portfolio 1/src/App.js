@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+﻿import { useState, useEffect, useMemo } from "react";
 import * as FaIcons from "react-icons/fa";
 import * as SiIcons from "react-icons/si";
 import { HiMenu, HiX, HiSun, HiMoon } from "react-icons/hi";
@@ -358,14 +358,27 @@ export default function App() {
                       ))}
                     </div>
 
-                    <a
-                      href={p.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="btn-outline project-link"
-                    >
-                      <FaIcons.FaGithub /> View on GitHub
-                    </a>
+                    {p.url && (
+  <a
+    href={p.url}
+    target="_blank"
+    rel="noreferrer"
+    className="btn-outline project-link"
+  >
+    <FaIcons.FaGithub /> View on GitHub
+  </a>
+)}
+
+{p.liveUrl && (
+  <a
+    href={p.liveUrl}
+    target="_blank"
+    rel="noreferrer"
+    className="btn-outline project-link"
+  >
+    <FaIcons.FaExternalLinkAlt /> View Live Project
+  </a>
+)}
                   </div>
                 ))}
               </div>
